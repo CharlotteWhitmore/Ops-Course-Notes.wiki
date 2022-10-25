@@ -1,3 +1,3 @@
 # Reading Notes: [China Spy Chip](https://www.bloomberg.com/news/features/2018-10-04/the-big-hack-how-china-used-a-tiny-chip-to-infiltrate-america-s-top-companies)
 
-I will put my reading notes here
+China showed us what is capable in a Hardware Hack!  This motherboard hack involved an extra chip smaller than a grain of rice that was inserted at the factory level.  The chip was not easily discovered until AWS went into further due diligence by sending a set of servers to Canada for third party review.  The subsequent consequences of this attack is a move away from China (due to security but also sanctions) to both other counties as well as bringing the technology back to North America.
